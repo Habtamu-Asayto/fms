@@ -1,0 +1,9 @@
+export type { IMasterDataRepository } from './base.repository';
+export type { IFertilizerTypeRepository } from './fertilizer-type.repository';
+export type { ICropCategoryRepository } from './crop-category.repository';
+export type { ICropTypeRepository } from './crop-type.repository';
+export type { ISeasonRepository } from './season.repository';
+export type { IBudgetYearRepository } from './budget-year.repository';
+export type { IFmsUnionRepository } from './union.repository';
+export type { IDestinationRepository } from './destination.repository';
+export type { IPrimaryCooperativeRepository } from './cooperative.repository';
